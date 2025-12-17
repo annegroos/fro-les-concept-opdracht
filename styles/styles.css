@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /*//////////////////////
 Table of Contents
 1. Global Styles
@@ -16,7 +19,33 @@ Table of Contents
  //////////////////////////*/
 
 /*---------------------------- 1. Global Styles ------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --purple: #5722CD;
+    --blue: #4845E4;
+    --pink: #ED4385;
+    --black-text: #0C0C0C;
+    --light-purple: #F2F0FF;
+    /*Uitzonderingen:*/
+    --examples-background: #F3F6F9;
+    --service-text:#7A7A7A;
+}
+
 /*---------------------------- 2. Typography ---------------------*/
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Merriweather", serif;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+}
+
 /*---------------------------- 3. Layout -------------------------*/
 /*----------------- 3.1 Reusable ---------------------------------*/
 /*----------------- 3.2 Other/buttons ----------------------------*/
