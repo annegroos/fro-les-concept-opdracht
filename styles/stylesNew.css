@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*//////////////////////
+Table of Contents
+1. Global Styles
+2. Typography
+3. Layout
+    3.1 Reusable
+    3.2 Other/buttons
+4. Areas
+    4.1 Header
+    4.2 Intro
+    4.3 Case Studies
+    4.4 Services
+    4.5 Form
+    4.6 Footer
+5. Media Queries
+ //////////////////////////*/
+
+/*---------------------------- 1. Global Styles ------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+:root {
+    --purple: #5722CD;
+    --blue: #4845E4;
+    --pink: #ED4385;
+    --black-text: #0C0C0C;
+    --light-purple: #F2F0FF;
+    /*Uitzonderingen:*/
+    --case-studies-background: #F3F6F9;
+    --services-text:#7A7A7A;
+}
+
+/*---------------------------- 2. Typography ---------------------*/
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Merriweather", serif;
+}
+
+p,
+a {
+    font-family: "Roboto", sans-serif;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/*---------------------------- 3. Layout -------------------------*/
+/*----------------- 3.1 Reusable ---------------------------------*/
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(134deg,rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
+}
+/*----------------- 3.2 Other/buttons ----------------------------*/
+/*---------------------------- 4. Areas --------------------------*/
+/*----------------- 4.1 Header -----------------------------------*/
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 20px 20px 0;
+
+    list-style: none;
+    /*border: purple 3px solid;*/
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.header {
+    display:block;
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 15px;
+    margin: 10px 200px 140px 200px;
+    /*border: green 3px solid;*/
+    color: white;
+    position: relative;
+}
+
+img {
+    max-width: 60px;
+    position:absolute;
+    top: 320px;
+    right: 270px;
+}
+
+.header-button {
+    background-color: var(--pink);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+
+    text-transform: uppercase;
+    font-size: .6rem;
+    font-family: "Roboto", sans-serif;
+}
+
+.header p {
+    margin: .80rem;
+    font-weight: normal;
+}
+
+/*----------------- 4.2 Intro ------------------------------------*/
+
+.introduction {
+    display:block;
+    text-align: center;
+    padding-top: 40px;
+    margin: 0 200px 200px 200px;
+
+    color: var(--purple);
+    font-weight: bold;
+    /*border: orange 3px solid;*/
+}
+
+h3 {
+    margin: .80rem 0;
+}
+
+.introduction p {
+    font-size: .8rem;
+    color: var(--black-text);
+    padding: 70px 0 0 0;
+}
+
+.introduction p a {
+    color: var(--purple);
+    text-decoration: none;
+}
+/*----------------- 4.3 Case Studies -----------------------------*/
+/*----------------- 4.4 Services ---------------------------------*/
+/*----------------- 4.5 Form -------------------------------------*/
+
+.form-container {
+    background: linear-gradient(134deg, rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
+}
+
+/*----------------- 4.6 Footer -----------------------------------*/
+/*---------------------------- 5. Media Queries ------------------*/

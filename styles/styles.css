@@ -11,7 +11,7 @@ Table of Contents
 4. Areas
     4.1 Header
     4.2 Intro
-    4.3 Examples
+    4.3 Case Studies
     4.4 Services
     4.5 Form
     4.6 Footer
@@ -32,8 +32,8 @@ Table of Contents
     --black-text: #0C0C0C;
     --light-purple: #F2F0FF;
     /*Uitzonderingen:*/
-    --examples-background: #F3F6F9;
-    --service-text:#7A7A7A;
+    --case-studies-background: #F3F6F9;
+    --services-text:#7A7A7A;
 }
 
 /*---------------------------- 2. Typography ---------------------*/
@@ -42,17 +42,86 @@ h1, h2, h3, h4, h5, h6 {
     font-family: "Merriweather", serif;
 }
 
-p {
+p,
+a {
     font-family: "Roboto", sans-serif;
+}
+
+button {
+    font-family: inherit;
 }
 
 /*---------------------------- 3. Layout -------------------------*/
 /*----------------- 3.1 Reusable ---------------------------------*/
+
+.outer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+
+    border: purple 5px solid;
+}
+
+.inner-container-large{
+    flex-basis: 1200px;
+    border: 3px solid hotpink;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /*padding: 0 20px 0 20px;*/
+
+.inner-container-small{
+    flex-basis: 200px;
+    width: 600px;
+    text-align: center;
+    margin: 0 0 0 300px;
+
+    /*border: 1px solid hotpink;*/
+    border: green 5px solid;
+}
+.inner-container-medium {}
+
+}
+
 /*----------------- 3.2 Other/buttons ----------------------------*/
 /*---------------------------- 4. Areas --------------------------*/
 /*----------------- 4.1 Header -----------------------------------*/
+
+.header-container{
+    /*display: flex;*/
+    /*flex-direction: column;*/
+}
+
+nav {
+
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+
+    padding: 10px 20px 10px 20px;
+    border: orange 1px solid;
+}
+
+.header {
+    /*flex-basis: 100px*/
+    /*padding: 40px 70px 70px 70px;*/
+
+}
+
+
+
 /*----------------- 4.2 Intro ------------------------------------*/
-/*----------------- 4.3 Examples ---------------------------------*/
+
+/*----------------- 4.3 Case Studies -----------------------------*/
 /*----------------- 4.4 Services ---------------------------------*/
 /*----------------- 4.5 Form -------------------------------------*/
 /*----------------- 4.6 Footer -----------------------------------*/
