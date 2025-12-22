@@ -153,8 +153,9 @@ h3 {
 .case-studies-container {
     display: flex;
     flex-direction: column;
+    background: var(--case-studies-background);
 
-    margin: 0 10px 0 10px;
+    padding: 0 10px 0 10px;
 }
 
 .case-studies-articles {
@@ -208,6 +209,48 @@ h3 {
     box-shadow: 0 15px 16px rgba(0, 0, 0, 0.20);
 }
 /*----------------- 4.4 Services ---------------------------------*/
+
+.service-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px 20px;
+}
+
+.service-section {
+    flex-basis: 225px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    font-size: 15px;
+    border: 1px solid var(--purple);
+    padding: 15px;
+    height: 210px;
+
+    box-shadow: 0 15px 16px rgba(0, 0, 0, 0.10);
+}
+
+.service-section img {
+    height: 44px;
+    width: 44px;
+}
+
+.service-section h4 {
+    color: var(--purple);
+}
+
+.service-section p {
+    color: var(--services-text);
+    font-size: 10px;
+    padding-top: 10px;
+}
+
 /*----------------- 4.5 Form -------------------------------------*/
 
 .form-container {
