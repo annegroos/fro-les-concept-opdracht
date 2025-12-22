@@ -97,7 +97,7 @@ nav ul a {
     position: relative;
 }
 
-img {
+.header img {
     max-width: 60px;
     position:absolute;
     top: 320px;
@@ -149,6 +149,64 @@ h3 {
     text-decoration: none;
 }
 /*----------------- 4.3 Case Studies -----------------------------*/
+
+.case-studies-container {
+    display: flex;
+    flex-direction: column;
+
+    margin: 0 10px 0 10px;
+}
+
+.case-studies-articles {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.case-studies-articles:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.case-studies-info {
+    flex-basis: 250px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    margin: 20px 20px 20px 20px;
+    padding: 15px;
+
+    gap: 30px;
+}
+
+.case-studies-info p {
+    font-size: 12px;
+}
+
+.view-project-link {
+    color: var(--purple);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.image-wrapper {
+    flex-basis: 600px;
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.image-wrapper img {
+    width: 100%;
+    box-shadow: 0 15px 16px rgba(0, 0, 0, 0.20);
+}
 /*----------------- 4.4 Services ---------------------------------*/
 /*----------------- 4.5 Form -------------------------------------*/
 
