@@ -73,10 +73,11 @@ nav ul {
     flex-direction: row;
     justify-content: flex-end;
     align-items: center;
-    gap: 30px;
+    gap: 40px;
     padding: 20px 20px 20px 0;
 
     list-style: none;
+    font-size:12px;
     /*border: purple 3px solid;*/
 }
 
@@ -99,9 +100,10 @@ nav ul a {
 
 .header img {
     max-width: 60px;
+    height: 80px;
     position:absolute;
     top: 320px;
-    right: 270px;
+    right: 220px;
 }
 
 .header-button {
@@ -117,8 +119,13 @@ nav ul a {
 }
 
 .header p {
-    margin: .80rem;
-    font-weight: normal;
+    margin: 20px 0 20px 0;
+    font-weight: 300;
+    font-size: 17px;
+}
+
+header h1 {
+    font-size: 28px;
 }
 
 /*----------------- 4.2 Intro ------------------------------------*/
@@ -127,10 +134,10 @@ nav ul a {
     display:block;
     text-align: center;
     padding-top: 40px;
-    margin: 0 200px 200px 200px;
+    margin: 0 200px 60px 200px;
 
     color: var(--purple);
-    font-weight: bold;
+    font-weight: 500;
     /*border: orange 3px solid;*/
 }
 
@@ -155,7 +162,7 @@ h3 {
     flex-direction: column;
     background: var(--case-studies-background);
 
-    padding: 0 10px 100px 10px;
+    padding: 50px 0 100px 0;
 }
 
 .case-studies-articles {
@@ -164,7 +171,7 @@ h3 {
     justify-content: space-between;
     align-items: center;
 
-    margin: 20px auto;
+    margin: 30px;
     gap: 20px;
 }
 
@@ -181,25 +188,30 @@ h3 {
     align-items: flex-start;
 
     margin: 20px 20px 20px 20px;
-    padding: 15px;
+    padding: 10px;
 
     gap: 30px;
 }
 
 .case-studies-info p {
     font-size: 12px;
+    font-weight: 500;
+}
+
+.case-studies-info img {
+    width: 40px;
 }
 
 .view-project-link {
     color: var(--purple);
     text-decoration: none;
     text-transform: uppercase;
-    font-size: 12px;
+    font-size: 10px;
     font-weight: bold;
 }
 
 .image-wrapper {
-    flex-basis: 600px;
+    flex-basis: 480px;
     flex-grow: 0;
     flex-shrink: 1;
 }
@@ -332,3 +344,4 @@ footer {
     padding: 15px;
 }
 /*---------------------------- 5. Media Queries ------------------*/
+
