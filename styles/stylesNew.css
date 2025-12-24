@@ -366,10 +366,73 @@ footer {
         font-size: .7rem;
         padding-top: 60px;
     }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 100px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 400px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 400px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
+    }
 }
 
 
-@media screen and (max-width:665px) {
+@media screen and (min-width: 530px) and (max-width:665px) {
     nav ul {
         justify-content: center;
     }
@@ -398,5 +461,177 @@ footer {
     .introduction p {
         font-size: .7rem;
         padding-top: 40px;
+    }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 50px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .service-container {
+        flex-direction: column;
+        padding: 80px 100px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 400px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 400px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
+    }
+}
+
+/****************************************************************/
+@media screen and (max-width:530px) {
+    nav ul {
+        justify-content: center;
+    }
+
+    .inner-container-header {
+        padding-top: 40px;
+        margin: 10px 60px 140px 60px;
+    }
+
+    .inner-container-header img {
+        right: 110px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 20px;
+    }
+    .inner-container-header p {
+        font-size: 15px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 40px 60px 40px;
+    }
+
+    h3 {
+        font-size: .9rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 30px;
+    }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 50px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .service-container {
+        flex-direction: column;
+        padding: 80px 50px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 300px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 300px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
     }
 }
