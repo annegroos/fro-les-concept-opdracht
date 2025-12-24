@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /*//////////////////////
 Table of Contents
 1. Global Styles
@@ -8,7 +11,7 @@ Table of Contents
 4. Areas
     4.1 Header
     4.2 Intro
-    4.3 Examples
+    4.3 Case Studies
     4.4 Services
     4.5 Form
     4.6 Footer
@@ -16,14 +19,109 @@ Table of Contents
  //////////////////////////*/
 
 /*---------------------------- 1. Global Styles ------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --purple: #5722CD;
+    --blue: #4845E4;
+    --pink: #ED4385;
+    --black-text: #0C0C0C;
+    --light-purple: #F2F0FF;
+    /*Uitzonderingen:*/
+    --case-studies-background: #F3F6F9;
+    --services-text:#7A7A7A;
+}
+
 /*---------------------------- 2. Typography ---------------------*/
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Merriweather", serif;
+}
+
+p,
+a {
+    font-family: "Roboto", sans-serif;
+}
+
+button {
+    font-family: inherit;
+}
+
 /*---------------------------- 3. Layout -------------------------*/
 /*----------------- 3.1 Reusable ---------------------------------*/
+
+.outer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+
+    border: purple 5px solid;
+}
+
+.inner-container-large{
+    flex-basis: 1200px;
+    border: 3px solid hotpink;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /*padding: 0 20px 0 20px;*/
+
+.inner-container-header{
+    flex-basis: 200px;
+    width: 600px;
+    text-align: center;
+    margin: 0 0 0 300px;
+
+    /*border: 1px solid hotpink;*/
+    border: green 5px solid;
+}
+.inner-container-medium {}
+
+}
+
 /*----------------- 3.2 Other/buttons ----------------------------*/
 /*---------------------------- 4. Areas --------------------------*/
 /*----------------- 4.1 Header -----------------------------------*/
+
+.reusable-container{
+    /*display: flex;*/
+    /*flex-direction: column;*/
+}
+
+nav {
+
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+
+    padding: 10px 20px 10px 20px;
+    border: orange 1px solid;
+}
+
+.header {
+    /*flex-basis: 100px*/
+    /*padding: 40px 70px 70px 70px;*/
+
+}
+
+
+
 /*----------------- 4.2 Intro ------------------------------------*/
-/*----------------- 4.3 Examples ---------------------------------*/
+
+/*----------------- 4.3 Case Studies -----------------------------*/
 /*----------------- 4.4 Services ---------------------------------*/
 /*----------------- 4.5 Form -------------------------------------*/
 /*----------------- 4.6 Footer -----------------------------------*/

@@ -1,0 +1,633 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*//////////////////////
+Table of Contents
+1. Global Styles
+2. Typography
+3. Layout
+    3.1 Reusable
+    3.2 Other/buttons
+4. Areas
+    4.1 Header
+    4.2 Intro
+    4.3 Case Studies
+    4.4 Services
+    4.5 Form
+    4.6 Footer
+5. Media Queries
+ //////////////////////////*/
+
+/*---------------------------- 1. Global Styles ------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+:root {
+    --purple: #5722CD;
+    --blue: #4845E4;
+    --pink: #ED4385;
+    --black-text: #0C0C0C;
+    --light-purple: #F2F0FF;
+    /*Uitzonderingen:*/
+    --case-studies-background: #F3F6F9;
+    --services-text:#7A7A7A;
+}
+
+/*---------------------------- 2. Typography ---------------------*/
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Merriweather", serif;
+}
+
+p,
+a,
+button,
+input,
+label,
+textarea {
+    font-family: "Roboto", sans-serif;
+}
+
+/*---------------------------- 3. Layout -------------------------*/
+/*----------------- 3.1 Reusable ---------------------------------*/
+
+.reusable-container {
+    display: flex;
+    flex-direction: column;
+
+    color: white;
+    background: linear-gradient(134deg,rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
+}
+/*----------------- 3.2 Other/buttons ----------------------------*/
+/*---------------------------- 4. Areas --------------------------*/
+/*----------------- 4.1 Header -----------------------------------*/
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 20px 20px 0;
+
+    list-style: none;
+    font-size:12px;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.inner-container-header {
+    display:block;
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 15px;
+    margin: 10px 200px 140px 200px;
+    position: relative;
+}
+
+.inner-container-header img {
+    max-width: 60px;
+    height: 80px;
+    position:absolute;
+    top: 320px;
+    right: 220px;
+}
+
+.header-button {
+    background-color: var(--pink);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+
+    text-transform: uppercase;
+    font-size: .6rem;
+}
+
+.inner-container-header p {
+    margin: 20px 0 20px 0;
+    font-weight: 300;
+    font-size: 17px;
+}
+
+.inner-container-header h1 {
+    font-size: 28px;
+}
+
+/*----------------- 4.2 Intro ------------------------------------*/
+
+.introduction {
+    display:block;
+    text-align: center;
+    padding-top: 40px;
+    margin: 0 200px 60px 200px;
+
+    color: var(--purple);
+    font-weight: 500;
+}
+
+h3 {
+    margin: .80rem 0;
+}
+
+.introduction p {
+    font-size: .8rem;
+    color: var(--black-text);
+    padding-top: 70px;
+}
+
+.introduction p a {
+    color: var(--purple);
+    text-decoration: none;
+}
+/*----------------- 4.3 Case Studies -----------------------------*/
+
+.case-studies-container {
+    display: flex;
+    flex-direction: column;
+    background: var(--case-studies-background);
+
+    padding: 50px 0 100px 0;
+}
+
+.case-studies-articles {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 30px;
+    gap: 20px;
+}
+
+.case-studies-articles:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.case-studies-info {
+    flex-basis: 250px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    margin: 20px 20px 20px 20px;
+    padding: 10px;
+
+    gap: 30px;
+}
+
+.case-studies-info p {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.case-studies-info img {
+    width: 40px;
+}
+
+.view-project-link {
+    color: var(--purple);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.image-wrapper {
+    flex-basis: 480px;
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.image-wrapper img {
+    width: 100%;
+    box-shadow: 0 15px 16px rgba(0, 0, 0, 0.20);
+}
+/*----------------- 4.4 Services ---------------------------------*/
+
+.service-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 23px;
+    padding: 60px 20px;
+}
+
+.service-section {
+    flex-basis: 227px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    font-size: 15px;
+    border: 1px solid var(--purple);
+    padding: 22px;
+    height: 215px;
+
+    box-shadow: 0 15px 16px rgba(0, 0, 0, 0.10);
+}
+
+.service-section img {
+    height: 45px;
+    width: 45px;
+}
+
+.service-section h4 {
+    color: var(--purple);
+}
+
+.service-section p {
+    color: var(--services-text);
+    font-size: 10px;
+    padding-top: 10px;
+}
+
+/*----------------- 4.5 Form -------------------------------------*/
+
+.reusable-container {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(134deg, rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
+    color: white;
+}
+
+.form-inner-container h2{
+    text-align: center;
+    font-size: 28px;
+    padding-top: 60px;
+}
+
+.form-inner-container p{
+    font-size: 12px;
+    font-weight: 300;
+    text-align: center;
+    padding: 15px 0 10px 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    text-align: start;
+    font-size: 10px;
+}
+
+.contact-form input {
+    width: 500px;
+    padding: 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.contact-form textarea {
+    width: 500px;
+    padding: 10px 10px 100px 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+.contact-form button {
+    align-self: center;
+    background-color: var(--pink);
+    padding: 13px 50px 13px 50px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    border-radius: 80px;
+    margin-bottom: 50px;
+
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+/*----------------- 4.6 Footer -----------------------------------*/
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    font-size: 8px;
+    font-weight: 100;
+    padding: 15px;
+}
+
+/*---------------------------- 5. Media Queries ------------------*/
+
+@media screen and (min-width: 665px) and (max-width:768px) {
+
+    .inner-container-header {
+        padding-top: 50px;
+        margin: 10px 155px 140px 155px;
+    }
+
+    .inner-container-header img {
+        right: 140px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 24px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 160px 60px 160px;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 60px;
+    }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 100px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 400px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 400px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
+    }
+}
+
+/****************************************************************/
+@media screen and (min-width: 530px) and (max-width:665px) {
+
+    .inner-container-header {
+        padding-top: 40px;
+        margin: 10px 125px 140px 125px;
+    }
+
+    .inner-container-header img {
+        right: 140px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 24px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 110px 60px 110px;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 40px;
+    }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 50px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .service-container {
+        flex-direction: column;
+        padding: 80px 100px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 400px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 400px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
+    }
+}
+
+/****************************************************************/
+@media screen and (max-width:530px) {
+    nav ul {
+        justify-content: center;
+    }
+
+    .inner-container-header {
+        padding-top: 40px;
+        margin: 10px 60px 140px 60px;
+    }
+
+    .inner-container-header img {
+        right: 110px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 20px;
+    }
+    .inner-container-header p {
+        font-size: 15px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 40px 60px 40px;
+    }
+
+    h3 {
+        font-size: .9rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 30px;
+    }
+    /********************************/
+    .case-studies-container {
+        padding: 50px 0 100px 0;
+    }
+
+    .case-studies-articles {
+        flex-direction: column-reverse;
+    }
+
+    .case-studies-articles:nth-child(even) {
+        flex-direction: column-reverse;
+    }
+
+    .image-wrapper {
+        flex-basis: 50px;
+    }
+
+    .case-studies-info p {
+        font-size: 14px;
+    }
+
+    .case-studies-info h3 {
+        font-size: 18px;
+    }
+
+    .view-project-link {
+        font-size: 14px;
+    }
+    /********************************/
+    .service-container {
+        flex-direction: column;
+        padding: 80px 50px;
+    }
+    /********************************/
+    .form-inner-container h2{
+        font-size: 26px;
+    }
+
+    .form-inner-container p{
+        font-size: 14px;
+    }
+
+    .contact-form label {
+        font-size: 12px;
+    }
+
+    .contact-form input {
+        width: 300px;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    .contact-form textarea {
+        width: 300px;
+        padding: 20px 10px 100px 20px;
+        font-size: 12px;
+    }
+    .contact-form button {
+        padding: 20px 60px 20px 60px;
+        border-radius: 90px;
+        font-size: 12px;
+    }
+    /********************************/
+    footer {
+        font-size: 12px;
+        font-weight: 200;
+        padding: 25px;
+    }
+}
