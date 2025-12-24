@@ -82,7 +82,7 @@ nav ul a {
     font-weight: normal;
 }
 
-.header {
+.inner-container-header {
     display:block;
     text-align: center;
     padding-top: 60px;
@@ -92,7 +92,7 @@ nav ul a {
     position: relative;
 }
 
-.header img {
+.inner-container-header img {
     max-width: 60px;
     height: 80px;
     position:absolute;
@@ -111,13 +111,13 @@ nav ul a {
     font-size: .6rem;
 }
 
-.header p {
+.inner-container-header p {
     margin: 20px 0 20px 0;
     font-weight: 300;
     font-size: 17px;
 }
 
-header h1 {
+.inner-container-header h1 {
     font-size: 28px;
 }
 
@@ -140,7 +140,7 @@ h3 {
 .introduction p {
     font-size: .8rem;
     color: var(--black-text);
-    padding: 70px 0 0 0;
+    padding-top: 70px;
 }
 
 .introduction p a {
@@ -336,3 +336,67 @@ footer {
 }
 /*---------------------------- 5. Media Queries ------------------*/
 
+@media screen and (min-width: 665px) and (max-width:768px) {
+    nav ul {
+        justify-content: center;
+    }
+
+    .inner-container-header {
+        padding-top: 50px;
+        margin: 10px 155px 140px 155px;
+    }
+
+    .inner-container-header img {
+        right: 140px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 24px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 160px 60px 160px;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 60px;
+    }
+}
+
+
+@media screen and (max-width:665px) {
+    nav ul {
+        justify-content: center;
+    }
+
+    .inner-container-header {
+        padding-top: 40px;
+        margin: 10px 125px 140px 125px;
+    }
+
+    .inner-container-header img {
+        right: 140px;
+    }
+
+    .inner-container-header h1 {
+        font-size: 24px;
+    }
+    /********************************/
+    .introduction {
+        margin: 0 110px 60px 110px;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    .introduction p {
+        font-size: .7rem;
+        padding-top: 40px;
+    }
+}
