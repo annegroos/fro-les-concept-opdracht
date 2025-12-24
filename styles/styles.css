@@ -90,7 +90,7 @@ button {
 /*---------------------------- 4. Areas --------------------------*/
 /*----------------- 4.1 Header -----------------------------------*/
 
-.header-container{
+.reusable-container{
     /*display: flex;*/
     /*flex-direction: column;*/
 }

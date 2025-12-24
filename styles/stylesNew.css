@@ -47,17 +47,21 @@ h1, h2, h3, h4, h5, h6 {
 
 p,
 a,
-button {
+button,
+input,
+label,
+textarea {
     font-family: "Roboto", sans-serif;
 }
 
 /*---------------------------- 3. Layout -------------------------*/
 /*----------------- 3.1 Reusable ---------------------------------*/
 
-.header-container {
+.reusable-container {
     display: flex;
     flex-direction: column;
 
+    color: white;
     background: linear-gradient(134deg,rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
 }
 /*----------------- 3.2 Other/buttons ----------------------------*/
@@ -88,7 +92,6 @@ nav ul a {
     padding-top: 60px;
     padding-bottom: 15px;
     margin: 10px 200px 140px 200px;
-    color: white;
     position: relative;
 }
 
@@ -257,7 +260,7 @@ h3 {
 
 /*----------------- 4.5 Form -------------------------------------*/
 
-.form-container {
+.reusable-container {
     display: flex;
     flex-direction: column;
     background: linear-gradient(134deg, rgba(72, 69, 228, 1) 50%, rgba(87, 34, 205, 1) 70%);
@@ -293,7 +296,6 @@ h3 {
 .contact-form label {
     text-align: start;
     font-size: 10px;
-    font-family: "Roboto", sans-serif;
 }
 
 .contact-form input {
@@ -301,7 +303,6 @@ h3 {
     padding: 10px;
     font-size: 10px;
     font-weight: bold;
-    font-family: "Roboto", sans-serif;
 }
 
 .contact-form textarea {
@@ -309,7 +310,6 @@ h3 {
     padding: 10px 10px 100px 10px;
     font-size: 10px;
     font-weight: bold;
-    font-family: "Roboto", sans-serif;
 }
 .contact-form button {
     align-self: center;
@@ -326,6 +326,7 @@ h3 {
 }
 
 /*----------------- 4.6 Footer -----------------------------------*/
+
 footer {
     background: black;
     color: white;
@@ -334,12 +335,10 @@ footer {
     font-weight: 100;
     padding: 15px;
 }
+
 /*---------------------------- 5. Media Queries ------------------*/
 
 @media screen and (min-width: 665px) and (max-width:768px) {
-    nav ul {
-        justify-content: center;
-    }
 
     .inner-container-header {
         padding-top: 50px;
@@ -431,11 +430,8 @@ footer {
     }
 }
 
-
+/****************************************************************/
 @media screen and (min-width: 530px) and (max-width:665px) {
-    nav ul {
-        justify-content: center;
-    }
 
     .inner-container-header {
         padding-top: 40px;
